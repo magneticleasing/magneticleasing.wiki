@@ -1,0 +1,12 @@
+<p style="text-align: justify;">Recently, Magnetic Leasing, a sub-brand of Magnetic Group, closed a CFM56-7B engine deal. The deal includes rebuilding the engine at the Magnetic Engine's shop facilities in Tallinn, Estonia, before further commercial activities.&nbsp;&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Filip Stanisic, Head of Magnetic Engines, stated: "Quick turn shop visits have become increasingly in demand for CFM56 engines, and utilizing our own shop capability allows us to simultaneously optimize and minimize the costs of repair as well as TAT, which are vital for asset owners."&nbsp;</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">As for leasing, maximizing the synergies available on a group level is at the forefront of the business strategy. This means applying years of technical engine knowledge and merging it with&nbsp;<strong><a href="https://www.magneticleasing.co/asset-management/" rel="nofollow">asset management for aviation</a></strong>&nbsp;expertise, allowing the team to enhance further the development of module swaps and engine product lines.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: center;"><img src="http://justpaste.me/upload/20250519/df7d-389379ec5ef5ec7b7b6d98ca96a1/imageye___-_1730123960108.png" alt="" width="400" /></p>
+<p style="text-align: justify;">Chris Emechete, CEO at 3TOP, said: "We are delighted to now have Magnetic Leasing as a trusted partner. Having previously worked with the Magnetic Engine shop, I believe this transaction represents a further solidification of our strategic relationship with the Magnetic Group."</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">"Having a trusting partner like 3TOP Aviation Services always makes the transaction process smooth and efficient; many thanks to Chris, Paul, and their whole team, and we look forward to transacting together more in the future," added Alex Vella, CEO at Magnetic Leasing.</p>
+<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;">Artical Source:-&nbsp;<a href="https://www.magneticgroup.co/magnetic-leasing-acquires-a-cfm56-7b-from-new-trading-partner-3top-aviation-services/" rel="nofollow">https://www.magneticgroup.co/magnetic-leasing-acquires-a-cfm56-7b-from-new-trading-partner-3top-aviation-services/</a></p>
